@@ -5,7 +5,7 @@ license="MIT"
 [[mods]]
 modId="divineloadorder"
 version="1.0.0"
-displayName="Divine Load Order"
+displayName="NeoTechReborn-LoadFix"
 description="Let Supplementaries finish construction before DivineRPG reads its nested configuration classes."
 
 [[dependencies.divineloadorder]]
