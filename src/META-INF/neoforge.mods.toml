@@ -1,0 +1,38 @@
+modLoader="lowcodefml"
+loaderVersion="[4,5)"
+license="MIT"
+
+[[mods]]
+modId="divineloadorder"
+version="1.0.0"
+displayName="Divine Load Order"
+description="Let Supplementaries finish construction before DivineRPG reads its nested configuration classes."
+
+[[dependencies.divineloadorder]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.divineloadorder]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+
+# Ordering is relative to this mod. Both edges are needed.
+[[dependencies.divineloadorder]]
+modId="supplementaries"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.divineloadorder]]
+modId="divinerpg"
+type="required"
+versionRange="[0,)"
+ordering="BEFORE"
+side="BOTH"
